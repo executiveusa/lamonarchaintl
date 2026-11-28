@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import EditorialTeamSection from '@/components/EditorialTeamSection';
 import SocialDistributionPanel from '@/components/SocialDistributionPanel';
+import PuertoVallartaDirectorySection from '@/components/PuertoVallartaDirectorySection';
 
 const CATEGORIES = [
   { es: 'Todo', en: 'All', path: '/', icon: null },
@@ -72,6 +73,8 @@ const Index = () => {
       <Navigation />
 
       <Hero />
+
+      <PuertoVallartaDirectorySection />
 
       {/* Subtle editorial status bar */}
       <div className="bg-monarca-black text-white border-b border-white/10">
