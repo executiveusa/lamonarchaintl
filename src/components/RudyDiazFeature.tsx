@@ -182,7 +182,7 @@ const interviewEn = {
     }
   ],
   cultureCenterTitle: 'The Puerto Vallarta Cultural Center: Changing the Game',
-  cultureCenterDescription: 'Founded to support and amplify the work of local artists, the Puerto Vallarta Cultural Center provides residencies, public commissions, exhibition space, and direct financial support. For artists like Rudy, it\'s been transformative—creating the conditions for public art to thrive not as decoration, but as essential cultural infrastructure. The Center also connects artists with community projects, NGOs, and regional initiatives, making it possible for artists to build sustainable careers rooted in social impact.'
+  cultureCenterDescription: 'Founded to support and amplify the work of local artists, the Puerto Vallarta Cultural Center provides residencies, public commissions, exhibition space, and direct financial support. For artists like Rudy, it\'s been lasting—creating the conditions for public art to thrive not as decoration, but as essential cultural infrastructure. The Center also connects artists with community projects, NGOs, and regional initiatives, making it possible for artists to build sustainable careers rooted in social impact.'
 };
 
 const interviewEs = {
