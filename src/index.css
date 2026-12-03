@@ -158,3 +158,5 @@
 .text-balance {
   text-wrap: balance;
 }
+
+html, body { overflow-x: clip; max-width: 100%; }
