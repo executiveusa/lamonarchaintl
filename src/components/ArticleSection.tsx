@@ -77,7 +77,7 @@ const ArticleSection: React.FC<ArticleSectionProps> = ({ articles, isLoading }) 
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                     <div className="absolute top-4 left-4">
                       <span className="bg-monarca-terracotta text-white text-xs font-bold uppercase px-2.5 py-1 rounded">
-                        {isEn ? '★ Featured' : '★ Destacado'}
+                        {isEn ? 'Featured' : 'Destacado'}
                       </span>
                     </div>
                     <div className="absolute bottom-0 left-0 right-0 p-6">
