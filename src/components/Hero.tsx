@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
       <div className="absolute bottom-0 left-0 right-0 z-30 bg-monarca-black/80 backdrop-blur-sm border-t border-white/10">
         <div className="flex items-center overflow-hidden h-9">
           <span className="flex-shrink-0 bg-monarca-amber text-monarca-black text-[10px] font-black uppercase tracking-[0.2em] px-3 h-full flex items-center border-r border-black/20">
-            ✦ HOY
+            HOY
           </span>
           <div className="overflow-hidden flex-1">
             <div className="whitespace-nowrap animate-[ticker_45s_linear_infinite] text-white/80 text-xs font-medium inline-block">

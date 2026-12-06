@@ -84,7 +84,7 @@ const NewsletterSubscription: React.FC = () => {
           </form>
           <p className="mt-3 mx-auto text-center max-w-lg text-[15px] text-monarca-gray">
             {translations.privacy}{" "}
-            <a className="text-monarca-terracotta underline hover:text-monarca-orange" href="#">
+            <a className="inline-flex min-h-[44px] items-center text-monarca-terracotta underline hover:text-monarca-orange" href="/suscribirse">
               {translations.privacyLink}
             </a>
           </p>
