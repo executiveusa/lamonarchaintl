@@ -7,8 +7,8 @@ interface AnimatedBackgroundProps {
 }
 
 const AnimatedBackground: React.FC<AnimatedBackgroundProps> = ({
-  desktopPoster = 'https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1920&q=80',
-  mobilePoster = 'https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=768&q=70',
+  desktopPoster = '/hero-monarca.webp',
+  mobilePoster = '/hero-monarca.webp',
 }) => {
   const [visible, setVisible] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
