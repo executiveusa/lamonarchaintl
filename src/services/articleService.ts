@@ -37,11 +37,31 @@ interface LanguageState {
   setLanguage: (language: 'en' | 'es') => void;
 }
 
+function resolveInitialLanguage(): 'en' | 'es' {
+  try {
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    if (urlLang === 'en' || urlLang === 'es') {
+      localStorage.setItem('preferredLanguage', urlLang);
+      document.documentElement.lang = urlLang;
+      return urlLang;
+    }
+    const saved = localStorage.getItem('preferredLanguage');
+    const resolved: 'en' | 'es' = saved === 'en' || saved === 'es' ? saved : 'es';
+    document.documentElement.lang = resolved;
+    return resolved;
+  } catch {
+    return 'es';
+  }
+}
+
 // Create the language store with zustand
 export const useLanguageStore = create<LanguageState>((set) => ({
-  language: localStorage.getItem('preferredLanguage') as 'en' | 'es' || 'es',
+  language: resolveInitialLanguage(),
   setLanguage: (language: 'en' | 'es') => {
-    localStorage.setItem('preferredLanguage', language);
+    try {
+      localStorage.setItem('preferredLanguage', language);
+      document.documentElement.lang = language;
+    } catch { /* storage unavailable */ }
     set({ language });
   },
 }));
